@@ -1,0 +1,6 @@
+.env
+service_account.json
+PraveenResume.pdf
+venv/  
+__pycache__/
+
